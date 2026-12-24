@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+<title id="t">RAVAN raven mark</title>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#17191f"/><stop offset="1" stop-color="#08090c"/></linearGradient><linearGradient id="r" x2="1" y2="1"><stop stop-color="#ff765e"/><stop offset=".55" stop-color="#bd2534"/><stop offset="1" stop-color="#5b101b"/></linearGradient></defs>
+<rect width="512" height="512" rx="100" fill="url(#b)"/>
+<circle cx="256" cy="256" r="202" fill="none" stroke="#a82130" stroke-width="5"/>
+<circle cx="256" cy="256" r="183" fill="none" stroke="#f3e8df" stroke-opacity=".18" stroke-width="2" stroke-dasharray="5 13"/>
+<path d="M103 340 205 105 255 204 340 119 416 343 321 309 256 407 191 309Z" fill="url(#r)"/>
+<path d="m202 270 57-91 52 84-54-18Z" fill="#101116"/>
+<path d="m304 246 96 30-85 17Z" fill="#f3d8cc"/>
+<path d="m160 357 96-53 105 55-106 35Z" fill="#65131f"/>
+<path d="M256 73v34M256 405v34M73 256h34M405 256h34" stroke="#f26a59" stroke-width="5" stroke-linecap="round"/>
+</svg>
