@@ -23,6 +23,10 @@
   if (year) year.textContent = String(new Date().getFullYear());
 
   const items = document.querySelectorAll(".reveal");
+  const heroName = document.querySelector(".hero-name");
+  if (heroName && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    heroName.querySelectorAll("span").forEach((letter) => { letter.style.opacity = "1"; });
+  }
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   if (reduceMotion || !("IntersectionObserver" in window)) {
