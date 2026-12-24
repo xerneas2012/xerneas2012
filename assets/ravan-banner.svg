@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">RAVAN — Independent Creative Development</title>
+<desc id="desc">Dark charcoal and ember-red creator banner for game development, 3D art and creative technology.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090b0f"/><stop offset=".55" stop-color="#17191f"/><stop offset="1" stop-color="#260b10"/></linearGradient>
+  <linearGradient id="ember" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff6b55"/><stop offset=".55" stop-color="#b51f2b"/><stop offset="1" stop-color="#5b101b"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#d52c3c" stop-opacity=".34"/><stop offset="1" stop-color="#d52c3c" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".045" stroke-width="1"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+<ellipse cx="950" cy="165" rx="270" ry="190" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M0 292 C220 250 330 350 570 302 S950 260 1200 300" fill="none" stroke="#d62b3b" stroke-opacity=".32" stroke-width="1.5"/>
+<path d="M0 310 C260 270 370 365 640 320 S980 280 1200 322" fill="none" stroke="#fff" stroke-opacity=".08"/>
+<g transform="translate(875 40)">
+  <circle cx="125" cy="125" r="105" fill="none" stroke="#e54b50" stroke-opacity=".5" stroke-width="1.5"/>
+  <circle cx="125" cy="125" r="86" fill="none" stroke="#fff" stroke-opacity=".14" stroke-dasharray="3 9"/>
+  <circle cx="125" cy="125" r="105" fill="none" stroke="#ff6b55" stroke-width="2" stroke-dasharray="74 586" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 125 125" to="360 125 125" dur="18s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M62 156 103 70 126 111 160 77 194 156 155 143 130 181 107 143Z" fill="url(#ember)" opacity=".95"/>
+  <path d="M101 132 130 96 154 132 132 125Z" fill="#0b0d11"/>
+  <path d="M151 127 189 139 155 147Z" fill="#f0d7cb"/>
+  <path d="M79 177 123 159 166 178 131 188Z" fill="#5f111c"/>
+  <path d="M125 20V2 M125 248V230 M20 125H2 M248 125H230" stroke="#ff7b68" stroke-opacity=".7"/>
+</g>
+<g transform="translate(76 78)">
+  <text x="0" y="92" fill="#f4f0eb" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="800" letter-spacing="10">RAVAN</text>
+  <rect x="3" y="116" width="82" height="4" rx="2" fill="url(#ember)"/>
+  <text x="2" y="158" fill="#d6d0cc" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="4">INDEPENDENT CREATIVE DEVELOPMENT</text>
+  <text x="2" y="211" fill="#a9a5a3" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2">GAME WORLDS  /  3D ASSETS  /  CREATIVE TOOLS</text>
+</g>
+<path d="M0 0H1200" stroke="#d93a45" stroke-width="3" opacity=".85"/>
+<path d="M0 0H1200" stroke="#ff8b72" stroke-width="1" opacity=".7">
+  <animate attributeName="opacity" values=".15;.85;.15" dur="4s" repeatCount="indefinite"/>
+</path>
+</svg>
