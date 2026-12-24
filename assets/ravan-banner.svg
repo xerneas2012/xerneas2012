@@ -25,11 +25,12 @@
   <path d="M79 177 123 159 166 178 131 188Z" fill="#5f111c"/>
   <path d="M125 20V2 M125 248V230 M20 125H2 M248 125H230" stroke="#ff7b68" stroke-opacity=".7"/>
 </g>
-<g transform="translate(76 78)">
-  <text x="0" y="92" fill="#f4f0eb" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="800" letter-spacing="10">RAVAN</text>
-  <rect x="3" y="116" width="82" height="4" rx="2" fill="url(#ember)"/>
-  <text x="2" y="158" fill="#d6d0cc" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="4">INDEPENDENT CREATIVE DEVELOPMENT</text>
-  <text x="2" y="211" fill="#a9a5a3" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2">GAME WORLDS  /  3D ASSETS  /  CREATIVE TOOLS</text>
+<g transform="translate(76 66)">
+  <text x="2" y="24" fill="#ff7968" font-family="Bahnschrift, 'Segoe UI', sans-serif" font-size="12" font-weight="700" letter-spacing="5">INDEPENDENT CREATOR / INDIA</text>
+  <text x="0" y="118" fill="#f4f0eb" font-family="Bahnschrift, 'Arial Black', 'Segoe UI', sans-serif" font-size="86" font-weight="900" letter-spacing="8">RAVAN</text>
+  <rect x="3" y="143" width="88" height="4" rx="2" fill="url(#ember)"/>
+  <text x="2" y="183" fill="#e0d9d4" font-family="Aptos, 'Segoe UI', sans-serif" font-size="19" font-weight="600" letter-spacing="3.2">GAME DEVELOPMENT  /  3D ART</text>
+  <text x="2" y="220" fill="#aaa4a1" font-family="Aptos, 'Segoe UI', sans-serif" font-size="14" font-weight="500" letter-spacing="2.5">CREATIVE TECHNOLOGY · ORIGINAL PROJECTS</text>
 </g>
 <path d="M0 0H1200" stroke="#d93a45" stroke-width="3" opacity=".85"/>
 <path d="M0 0H1200" stroke="#ff8b72" stroke-width="1" opacity=".7">
