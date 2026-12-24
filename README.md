@@ -1,62 +1,78 @@
-<!-- RAVAN | Creator Profile -->
-
+<!-- RAVAN | Independent Creative Development -->
 <div align="center">
 
-# RAVAN
+<img src="assets/ravan-banner.svg" alt="RAVAN — Independent Creative Development" width="100%" />
 
-### GAME DEVELOPER · 3D ARTIST · CREATIVE BUILDER
+### GAME DEVELOPMENT · 3D ART · CREATIVE TECHNOLOGY
 
-**BUILD WORLDS. SHAPE CREATURES. TELL STORIES.**
+**Building playable worlds, original creatures, and tools that turn ideas into real projects.**
 
-<img src="https://img.shields.io/badge/UNITY-GAME%20DEV-8B0000?style=for-the-badge&logo=unity&logoColor=white&labelColor=101010" alt="Unity game development" />
-<img src="https://img.shields.io/badge/BLENDER-3D%20ART-8B0000?style=for-the-badge&logo=blender&logoColor=white&labelColor=101010" alt="Blender 3D art" />
-<img src="https://img.shields.io/badge/RAVAN-INDEPENDENT%20CREATOR-8B0000?style=for-the-badge&labelColor=101010" alt="RAVAN independent creator" />
+[Projects](#selected-work) · [Toolkit](#toolkit) · [Current direction](#current-direction)
 
 </div>
 
 ---
 
-## ⛧ About RAVAN
+## About
 
-I build interactive worlds, model characters and creatures, and experiment with creative technology. My work sits at the intersection of **game development, 3D art, visual design, and hands-on problem solving**.
+I'm **RAVAN**, an independent creator exploring the space between game development, 3D creation, and practical creative technology.
 
-This profile is a home for projects, experiments, and the things I build along the way.
+I learn by building: prototyping systems, modelling assets, testing workflows, fixing what breaks, and documenting the result. This GitHub profile is the workshop and public record of that process, not a list of technologies collected for decoration.
 
-## ⚙️ What I'm Building
+## Selected work
 
-| Project | Focus | Status |
+| Project | What it is | Stage |
 | --- | --- | --- |
-| **The Last Shift** | A hospital-themed horror game built with Unity. | In development |
-| **3D Characters & Creatures** | Character, monster, and prop modelling workflows using Blender and 3D tools. | Ongoing |
-| **Hoglin Truck** | A Minecraft-inspired, low-poly vehicle concept modelled in Blender. | Published |
+| **The Last Shift** | A hospital-themed horror game built in Unity, focused on atmosphere, environments, and gameplay systems. | In development |
+| **3D characters & creatures** | Character and creature modelling experiments, including AI-assisted concept-to-mesh workflows and Blender refinement for game use. | Ongoing |
+| **Hoglin Truck** | A Minecraft-inspired, low-poly vehicle concept created in Blender, with presentation renders and the source project. | Published |
 
-➡️ **[Explore Hoglin Truck](https://github.com/xerneas2012/Hoglin_Truck)**
+<div align="center">
 
-## 🧰 Creative Toolkit
+<a href="https://github.com/xerneas2012/Hoglin_Truck">
+  <img src="https://raw.githubusercontent.com/xerneas2012/Hoglin_Truck/main/renders/front_view.png" alt="Hoglin Truck — front view" width="78%" />
+</a>
 
-<p>
-  <img src="https://img.shields.io/badge/Unity-Game%20Engine-8B0000?style=flat-square&logo=unity&logoColor=white" alt="Unity" />
-  <img src="https://img.shields.io/badge/Blender-3D%20Creation-8B0000?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
-  <img src="https://img.shields.io/badge/C%23-Development-8B0000?style=flat-square&logo=csharp&logoColor=white" alt="C sharp" />
-  <img src="https://img.shields.io/badge/Python-Tools%20%26%20Scripting-8B0000?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-Version%20Control-8B0000?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-Projects-8B0000?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</p>
+**[Explore the Hoglin Truck project →](https://github.com/xerneas2012/Hoglin_Truck)**
 
-## 🎯 Current Focus
+</div>
 
-- Building gameplay systems and atmospheric environments in Unity.
-- Creating characters, creatures, props, and game-ready assets in Blender.
-- Improving the workflow from 3D concept to usable game asset.
-- Learning by prototyping, testing, refining, and publishing projects.
+## Toolkit
+
+| Area | Tools and technologies |
+| --- | --- |
+| Game development | Unity · C# |
+| 3D creation | Blender · TripoSR · FBX / GLB asset workflows |
+| Programming & automation | Python · scripting |
+| Development workflow | Git · GitHub |
+
+*Tools reflect hands-on project work and experimentation, not a claim of expertise in every feature.*
+
+## Current direction
+
+- Developing **The Last Shift** and learning to turn prototypes into complete game systems.
+- Creating original characters, creatures, props, and usable 3D assets.
+- Improving the path from concept image to refined, rig-ready and game-ready model.
+- Exploring local and AI-assisted creative tools within real hardware limits.
+- Publishing projects with clear documentation, useful previews, and honest progress notes.
+
+## Principles
+
+**Build first. Test honestly. Improve deliberately.**
+
+- Original work over empty claims.
+- Clear documentation over flashy noise.
+- Practical skills over inflated skill lists.
+- Finished, usable results over abandoned experiments.
 
 ---
 
 <div align="center">
 
-### BUILD · CREATE · EXPLORE
+<img src="assets/ravan-mark.svg" alt="RAVAN raven mark" width="88" />
 
-**RAVAN**  
-<sub>INDEPENDENT CREATIVE DEVELOPMENT</sub>
+**RAVAN**
+
+<sub>INDEPENDENT CREATIVE DEVELOPMENT · GAME WORLDS · 3D ASSETS · TOOLS</sub>
 
 </div>
