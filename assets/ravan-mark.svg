@@ -1,35 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-<title id="title">RAVAN crowned raven emblem</title>
-<desc id="desc">A sharp black raven with a crimson eye, dark crown and angular metallic R mark.</desc>
+<title id="title">RAVAN crowned R emblem</title><desc id="desc">A sharp crimson crown above a scratched metallic R, matching the RAVAN profile artwork.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17191e"/><stop offset="1" stop-color="#07080b"/></linearGradient>
-  <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0e5df"/><stop offset=".28" stop-color="#73737b"/><stop offset=".62" stop-color="#292a31"/><stop offset="1" stop-color="#a7a0a1"/></linearGradient>
-  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff786b"/><stop offset=".5" stop-color="#d51f35"/><stop offset="1" stop-color="#650b1c"/></linearGradient>
-  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <clipPath id="round"><circle cx="256" cy="256" r="244"/></clipPath>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1a090e"/><stop offset="1" stop-color="#030407"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0eb"/><stop offset=".4" stop-color="#aaa1a7"/><stop offset="1" stop-color="#4b414b"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5a59"/><stop offset=".55" stop-color="#df1732"/><stop offset="1" stop-color="#690a1a"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<g clip-path="url(#round)">
-  <rect width="512" height="512" fill="url(#bg)"/>
-  <circle cx="320" cy="235" r="175" fill="#8c1425" opacity=".15"/>
-  <circle cx="320" cy="235" r="145" fill="none" stroke="#b51d30" stroke-width="2" opacity=".55"/>
-  <path d="M90 415 133 292 95 244 176 257 212 164 260 211 324 159 355 225 430 246 370 277 408 390 320 350 253 452 190 368Z" fill="#090a0e" stroke="#34343b" stroke-width="5"/>
-  <path d="M106 288 171 185 225 213 281 174 338 226 407 252 346 273 301 312 245 292 186 343Z" fill="#17191f" stroke="#55515a" stroke-width="4"/>
-  <path d="M115 274 180 202 230 226 284 191 340 235 392 253 329 260 276 284 216 267 166 310Z" fill="#25262d"/>
-  <path d="M139 260 203 216 250 238 302 209 343 245 393 255 341 266 294 289 242 270 195 300Z" fill="#0a0b10"/>
-  <path d="M302 240 437 267 346 292 291 280Z" fill="url(#steel)" stroke="#17181d" stroke-width="5"/>
-  <path d="M302 240 437 267 346 276 301 264Z" fill="#25262c"/>
-  <path d="M280 244 309 253 285 261Z" fill="#ff263e" filter="url(#glow)"/>
-  <path d="M285 250 309 253 287 258Z" fill="#fff0e8"/>
-  <path d="M115 318 183 281 239 302 289 286 347 314 292 322 245 353 190 345 151 384Z" fill="#101116" stroke="#3b3a42" stroke-width="3"/>
-  <path d="M105 353 184 310 233 324 283 304 360 339 300 350 250 414 213 365 157 402Z" fill="#0a0b10"/>
-  <path d="M150 340 224 302 277 316 332 302 390 342 323 354 268 423 229 365 177 390Z" fill="none" stroke="url(#red)" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M182 320 250 337 309 322 356 347 302 365 265 411 236 368 198 373Z" fill="url(#steel)" opacity=".95"/>
-  <path d="M218 340 260 351 298 343 321 356 286 369 266 394 251 366 226 365Z" fill="#101116"/>
-  <path d="M205 128 225 72 245 115 256 40 269 115 291 72 309 128" fill="none" stroke="url(#steel)" stroke-width="12" stroke-linejoin="miter"/>
-  <path d="M202 132 256 111 312 132" fill="none" stroke="#1a1b21" stroke-width="13"/>
-  <path d="M256 83 277 111 256 139 235 111Z" fill="url(#red)" stroke="#f1a19a" stroke-width="3"/>
-  <path d="M104 280 165 242 209 253M127 306 186 270M159 356 211 326M188 389 235 353" fill="none" stroke="#d52b3d" stroke-width="4" opacity=".8"/>
-  <path d="M256 22 256 50M256 462 256 490" stroke="#d72b3d" stroke-width="3" opacity=".7"/>
-</g>
-<circle cx="256" cy="256" r="244" fill="none" stroke="#a91b2d" stroke-width="7"/>
+<rect width="512" height="512" rx="70" fill="url(#bg)"/>
+<circle cx="256" cy="270" r="208" fill="none" stroke="#8e1527" stroke-width="3" opacity=".7"/>
+<circle cx="256" cy="270" r="190" fill="none" stroke="#ef3544" stroke-width="2" stroke-dasharray="3 17" opacity=".5"/>
+<path d="M120 175 100 92l83 51 72-112 73 112 83-51-20 83H120z" fill="#08090d" stroke="url(#silver)" stroke-width="11" stroke-linejoin="miter"/>
+<path d="M125 186h262" stroke="url(#red)" stroke-width="13"/>
+<path d="M256 105 279 135 256 164 233 135z" fill="url(#red)" filter="url(#glow)"/>
+<path d="M133 390 212 205 285 205q105 0 105 86 0 67-73 83l83 102h-91l-75-98-40 98z" fill="none" stroke="url(#silver)" stroke-width="31" stroke-linejoin="miter"/>
+<path d="M215 275h66q35 0 35 22 0 24-35 24h-66" fill="none" stroke="#0a090d" stroke-width="18"/>
+<path d="M110 420 226 348 365 420M154 453 270 392 390 445" fill="none" stroke="url(#red)" stroke-width="12" stroke-linecap="square"/>
+<path d="M84 270 158 245M346 225l82-36M90 330l64-20M365 352l76 30" stroke="#ed263c" stroke-width="6" opacity=".75"/>
 </svg>
