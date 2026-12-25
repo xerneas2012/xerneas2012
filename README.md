@@ -71,7 +71,7 @@ I learn by building: prototyping systems, modelling assets, testing workflows, f
 
 <div align="center">
 
-<img src="assets/ravan-mark.svg" alt="RAVAN raven mark" width="88" />
+<img src="assets/ravan-mark.svg" alt="RAVAN heraldic emblem" width="88" />
 
 **RAVAN**
 
