@@ -1,19 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-<title id="title">RAVAN crowned R emblem</title><desc id="desc">A sharp crimson crown above a scratched metallic R, matching the RAVAN profile artwork.</desc>
+<title id="title">RAVAN heraldic R</title><desc id="desc">A restrained dark heraldic crest with a crowned R, crimson enamel and a small steel-blue detail.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1a090e"/><stop offset="1" stop-color="#030407"/></linearGradient>
- <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0eb"/><stop offset=".4" stop-color="#aaa1a7"/><stop offset="1" stop-color="#4b414b"/></linearGradient>
- <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5a59"/><stop offset=".55" stop-color="#df1732"/><stop offset="1" stop-color="#690a1a"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="field" x2="0" y2="1"><stop stop-color="#171a22"/><stop offset="1" stop-color="#090b10"/></linearGradient>
+ <linearGradient id="steel" x2="1" y2="1"><stop stop-color="#d7d8d6"/><stop offset=".55" stop-color="#8f969e"/><stop offset="1" stop-color="#505963"/></linearGradient>
 </defs>
-<rect width="512" height="512" rx="70" fill="url(#bg)"/>
-<circle cx="256" cy="270" r="208" fill="none" stroke="#8e1527" stroke-width="3" opacity=".7"/>
-<circle cx="256" cy="270" r="190" fill="none" stroke="#ef3544" stroke-width="2" stroke-dasharray="3 17" opacity=".5"/>
-<path d="M120 175 100 92l83 51 72-112 73 112 83-51-20 83H120z" fill="#08090d" stroke="url(#silver)" stroke-width="11" stroke-linejoin="miter"/>
-<path d="M125 186h262" stroke="url(#red)" stroke-width="13"/>
-<path d="M256 105 279 135 256 164 233 135z" fill="url(#red)" filter="url(#glow)"/>
-<path d="M133 390 212 205 285 205q105 0 105 86 0 67-73 83l83 102h-91l-75-98-40 98z" fill="none" stroke="url(#silver)" stroke-width="31" stroke-linejoin="miter"/>
-<path d="M215 275h66q35 0 35 22 0 24-35 24h-66" fill="none" stroke="#0a090d" stroke-width="18"/>
-<path d="M110 420 226 348 365 420M154 453 270 392 390 445" fill="none" stroke="url(#red)" stroke-width="12" stroke-linecap="square"/>
-<path d="M84 270 158 245M346 225l82-36M90 330l64-20M365 352l76 30" stroke="#ed263c" stroke-width="6" opacity=".75"/>
+<rect width="512" height="512" rx="58" fill="url(#field)"/>
+<path d="M256 32 425 98v143c0 107-66 185-169 239C153 426 87 348 87 241V98z" fill="none" stroke="#59616c" stroke-width="5"/>
+<path d="M256 53 405 111v130c0 92-55 159-149 210-94-51-149-118-149-210V111z" fill="none" stroke="#a52d3b" stroke-width="3"/>
+<path d="M154 173 137 103l74 43 45-88 45 88 74-43-17 70z" fill="#a52d3b" stroke="#d5d4d0" stroke-width="8" stroke-linejoin="miter"/>
+<path d="M164 181h184" stroke="#6f879d" stroke-width="7"/>
+<path d="M183 374V206h105c57 0 88 28 88 77 0 39-21 65-58 75l65 80h-70l-58-74h-13v74zm59-122v63h43c22 0 33-10 33-31 0-21-11-32-33-32z" fill="url(#steel)"/>
+<path d="M307 352 365 410" stroke="#a52d3b" stroke-width="12" stroke-linecap="square"/>
+<path d="M116 257h24m232 0h24" stroke="#6f879d" stroke-width="5"/>
+<circle cx="256" cy="110" r="8" fill="#6f879d"/>
 </svg>
