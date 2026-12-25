@@ -400,3 +400,62 @@ body::after { opacity: .022; }
 @media (prefers-reduced-motion: reduce) {
   .game-hud, .visual-frame::before { animation: none !important; }
 }
+
+
+/* RAVAN / CROWNED CREATOR — final identity palette */
+:root {
+  --bg: #080b0a;
+  --panel: #101713;
+  --panel-soft: #17221b;
+  --ink: #f0eee8;
+  --muted: #aab4aa;
+  --dim: #78877b;
+  --line: rgba(151, 181, 153, .18);
+  --red: #c52f3b;
+  --ember: #73c47a;
+  --blue: #b99a58;
+}
+body::before {
+  background:
+    radial-gradient(ellipse at 52% 16%, rgba(181, 32, 45, .17), transparent 34%),
+    radial-gradient(ellipse at 12% 54%, rgba(63, 159, 91, .15), transparent 35%),
+    radial-gradient(ellipse at 90% 72%, rgba(63, 159, 91, .08), transparent 30%),
+    linear-gradient(rgba(151,181,153,.022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(151,181,153,.022) 1px, transparent 1px);
+  background-size: auto, auto, auto, 56px 56px, 56px 56px;
+}
+body::after { opacity: .018; }
+.brand img, .footer-brand img { box-shadow: 0 0 18px rgba(197,47,59,.18); }
+.hero-title { text-shadow: 0 0 38px rgba(75,154,91,.12); }
+.hero-name::after { background: linear-gradient(90deg, transparent, var(--red) 22%, var(--ember) 78%, transparent); }
+.button-primary { background: linear-gradient(120deg, #a51f31, #6f1c2a); border-color: rgba(115,196,122,.38); box-shadow: 0 10px 30px rgba(0,0,0,.24); }
+.button-primary:hover { background: linear-gradient(120deg, #c52f3b, #7e2730); box-shadow: 0 12px 32px rgba(115,196,122,.12); }
+.visual-frame { background: #0d1410; border-color: rgba(115,196,122,.3); box-shadow: 0 26px 64px rgba(0,0,0,.42); }
+.visual-frame::after { border-color: rgba(115,196,122,.2); }
+.hero-banner { aspect-ratio: 1.22 / 1; object-fit: cover; object-position: center 42%; }
+.orbit { border-color: rgba(115,196,122,.24); }
+.orbit-two { border-color: rgba(197,47,59,.3); }
+.game-hud { border-color: rgba(115,196,122,.36); background: rgba(8,14,10,.96); }
+.game-hud::before, .game-hud::after { border-color: var(--ember); }
+.game-hud-top b, .game-hud-main strong i { color: var(--ember); }
+.hud-live-dot { background: var(--ember); }
+.game-hud-meter i { background: rgba(115,196,122,.25); }
+.game-hud-meter i:nth-child(3n) { background: rgba(197,47,59,.45); }
+.intro-band { background: rgba(14,25,17,.88); border-color: var(--line); }
+.intro-band-track b { color: var(--ember); }
+.project { background: linear-gradient(145deg, rgba(18,27,21,.96), rgba(10,15,12,.98)); border-color: var(--line); }
+.project-visual { background: #101812; }
+.project-visual::before { background:
+  linear-gradient(135deg, rgba(197,47,59,.14), transparent 55%),
+  repeating-linear-gradient(0deg, transparent 0 39px, rgba(115,196,122,.045) 40px),
+  repeating-linear-gradient(90deg, transparent 0 39px, rgba(115,196,122,.045) 40px); }
+.project-meta .status i, .frame-status i { background: var(--ember); box-shadow: 0 0 10px rgba(115,196,122,.55); }
+.status-done i { background: #b6a16a; }
+.tag-row span { border-color: rgba(115,196,122,.24); background: rgba(115,196,122,.055); }
+.process-step { border-color: var(--line); }
+.process-step > span, .section-kicker > span:first-child { color: var(--ember); }
+.closing { border-color: var(--line); }
+.site-footer { border-color: var(--line); }
+@media (hover: hover) and (pointer: fine) {
+  .project:hover { border-color: rgba(115,196,122,.42); box-shadow: 0 14px 38px rgba(0,0,0,.3); }
+}
