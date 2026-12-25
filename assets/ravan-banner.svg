@@ -1,33 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">RAVAN — crowned creator</title>
-<desc id="desc">A cinematic dark-fantasy creator identity with a crimson moon, emerald-lit ruins, a crowned central silhouette, and a spectral stag.</desc>
+<title id="title">RAVAN — Blood Moon</title>
+<desc id="desc">A dark crimson fantasy banner with a softly glowing blood moon, spectral stag, drifting embers, and a crowned central figure. RAVAN identity text remains clear and readable.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050807"/><stop offset=".55" stop-color="#111a14"/><stop offset="1" stop-color="#070908"/></linearGradient>
- <radialGradient id="moon"><stop stop-color="#b93642"/><stop offset=".72" stop-color="#641c29"/><stop offset="1" stop-color="#2b1019"/></radialGradient>
- <linearGradient id="green" x2="0" y2="1"><stop stop-color="#8ad18b"/><stop offset="1" stop-color="#1d6037"/></linearGradient>
- <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#f0e8d7"/><stop offset="1" stop-color="#8f978e"/></linearGradient>
- <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#8ab98d" stroke-opacity=".09"/></pattern>
+  <linearGradient id="bg" x2="0.9" y2="1"><stop stop-color="#050407"/><stop offset=".52" stop-color="#16070c"/><stop offset="1" stop-color="#050407"/></linearGradient>
+  <radialGradient id="moon"><stop stop-color="#ff777d"/><stop offset=".58" stop-color="#c91f35"/><stop offset=".88" stop-color="#74101f"/><stop offset="1" stop-color="#310811"/></radialGradient>
+  <radialGradient id="moonAura"><stop stop-color="#ff263f" stop-opacity=".34"/><stop offset="1" stop-color="#ff263f" stop-opacity="0"/></radialGradient>
+  <linearGradient id="antler" x2="0" y2="1"><stop stop-color="#ffd0d0"/><stop offset=".55" stop-color="#ff4056"/><stop offset="1" stop-color="#8d1028"/></linearGradient>
+  <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff0c9"/><stop offset=".55" stop-color="#c99a56"/><stop offset="1" stop-color="#68401f"/></linearGradient>
+  <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="18"/></filter>
+  <filter id="stagGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="emberGlow" x="-300%" y="-300%" width="700%" height="700%"><feGaussianBlur stdDeviation="3"/></filter>
+  <pattern id="grain" width="90" height="90" patternUnits="userSpaceOnUse"><circle cx="8" cy="13" r="1" fill="#ffb4b4" opacity=".12"/><circle cx="57" cy="61" r="1" fill="#ffb4b4" opacity=".08"/><path d="M0 89L89 0" stroke="#ff5264" stroke-opacity=".035"/></pattern>
 </defs>
-<rect width="1200" height="760" fill="url(#bg)"/><rect width="1200" height="760" fill="url(#grid)"/>
-<circle cx="600" cy="280" r="220" fill="url(#moon)" opacity=".92"/><circle cx="600" cy="280" r="236" fill="none" stroke="#b52a39" stroke-width="3" opacity=".8"/>
-<path d="M0 490 70 400V255h64v92h54V220h65v270zm1200 0-70-90V255h-64v92h-54V220h-65v270z" fill="#070a08" stroke="#3b6146" stroke-width="5"/>
-<path d="M0 510h1200" stroke="#4b8c57" stroke-width="3" opacity=".65"/>
-<g fill="none" stroke="url(#green)" stroke-width="9" stroke-linecap="round" opacity=".82">
- <path d="M150 470Q100 365 130 260Q70 215 48 150M130 260Q185 220 205 145M115 300Q65 290 34 240M150 215Q140 160 165 105"/>
- <path d="M1050 470Q1100 365 1070 260Q1130 215 1152 150M1070 260Q1015 220 995 145M1085 300Q1135 290 1166 240"/>
+<style>
+  .ember{fill:#ff6875;filter:url(#emberGlow);animation:rise 9s linear infinite}
+  .ember:nth-of-type(2n){animation-duration:12s;animation-delay:-4s}
+  .ember:nth-of-type(3n){animation-duration:15s;animation-delay:-8s}
+  .moonAura{transform-origin:820px 285px;animation:moonPulse 7s ease-in-out infinite}
+  .stagGlow{animation:stagPulse 5.5s ease-in-out infinite}
+  @keyframes rise{0%{transform:translate3d(0,90px,0);opacity:0}15%{opacity:.85}85%{opacity:.55}100%{transform:translate3d(24px,-180px,0);opacity:0}}
+  @keyframes moonPulse{0%,100%{opacity:.55;transform:scale(.96)}50%{opacity:.9;transform:scale(1.04)}}
+  @keyframes stagPulse{0%,100%{opacity:.65}50%{opacity:1}}
+  @media(prefers-reduced-motion:reduce){.ember,.moonAura,.stagGlow{animation:none!important}}
+</style>
+<rect width="1200" height="760" fill="url(#bg)"/>
+<circle class="moonAura" cx="820" cy="285" r="300" fill="url(#moonAura)"/>
+<circle cx="820" cy="285" r="224" fill="url(#moon)"/>
+<circle cx="820" cy="285" r="239" fill="none" stroke="#ff5264" stroke-width="3" opacity=".6"/>
+<circle cx="820" cy="285" r="252" fill="none" stroke="#ff5264" stroke-width="1" opacity=".22"/>
+<g opacity=".28" fill="#080609" stroke="#42101b" stroke-width="7">
+ <path d="M0 520V370l58-54 37 32v-90l52-48 49 42v268z"/>
+ <path d="M1200 520V350l-55-62-35 34v-95l-62-55-48 42v306z"/>
+ <path d="M0 760V620l90-70 75 42 70-65 90 62v171z"/>
+ <path d="M1200 760V600l-92-60-76 45-70-58-86 66v167z"/>
 </g>
-<g fill="#70c67d"><circle cx="129" cy="263" r="9"/><circle cx="1071" cy="263" r="9"/></g>
-<path d="M365 590V470q0-65 72-65h326q72 0 72 65v120l-60 90H425z" fill="#080d0a" stroke="#4a6950" stroke-width="8"/>
-<path d="M425 485h350v110H425z" fill="#17231a" stroke="#9c2937" stroke-width="4"/>
-<path d="M455 605q-42-108-8-205 38-92 153-118 115 26 153 118 34 97-8 205-145 72-290 0z" fill="#0a100c" stroke="#46634b" stroke-width="6"/>
-<path d="M520 350q-18-105 80-145 98 40 80 145l-22 120H542z" fill="#080b09" stroke="#5d805f" stroke-width="6"/>
-<path d="M500 218 485 150l70 38 45-88 45 88 70-38-15 68z" fill="#171d17" stroke="url(#metal)" stroke-width="8" stroke-linejoin="miter"/>
-<path d="M510 235h180" stroke="#b72c3a" stroke-width="8"/>
-<path d="M540 430 660 400l55 52-75 45 75 70-52-4-76-61-42 72-22-12 50-84-58-2z" fill="none" stroke="#b72c3a" stroke-width="13" stroke-linejoin="miter"/>
-<path d="M85 635h210m610 0h210" stroke="#6fba79" stroke-width="3" opacity=".65"/>
-<text x="78" y="92" fill="#e9e7df" font-family="Arial,sans-serif" font-size="25" letter-spacing="8">RAVAN / CREATIVE DEVELOPMENT</text>
-<text x="1122" y="92" text-anchor="end" fill="#8ccf8e" font-family="monospace" font-size="15" letter-spacing="4">BUILD • CREATE • EXPLORE</text>
-<text x="600" y="650" text-anchor="middle" fill="#eeeae1" font-family="Georgia,serif" font-size="92" letter-spacing="17">RAVAN</text>
-<text x="600" y="705" text-anchor="middle" fill="#a9b7a8" font-family="monospace" font-size="17" letter-spacing="6">GAME DEVELOPMENT / 3D ART / CREATIVE TECHNOLOGY</text>
-<path d="M0 742H1200" stroke="#b52a39" stroke-width="5"/>
+<g class="stagGlow" fill="none" stroke="#ff344f" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" opacity=".8" filter="url(#stagGlow)">
+ <path d="M220 490Q188 421 205 346Q169 318 151 264M205 346Q251 308 267 251M187 385Q143 373 117 336M219 312Q218 257 245 215M151 264Q109 235 83 189M267 251Q301 210 312 163M205 346Q183 287 189 225"/>
+ <path d="M205 346Q255 350 287 386L320 420 300 455 250 460 218 438Z"/>
+</g>
+<g fill="none" stroke="url(#antler)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M220 490Q188 421 205 346Q169 318 151 264M205 346Q251 308 267 251M187 385Q143 373 117 336M219 312Q218 257 245 215M151 264Q109 235 83 189M267 251Q301 210 312 163M205 346Q183 287 189 225"/>
+ <path d="M205 346Q255 350 287 386L320 420 300 455 250 460 218 438Z"/>
+ <path d="M285 393l55-15 38 22-18 31-60-4"/>
+</g>
+<path d="M0 570Q180 500 340 570T680 565T1200 550V760H0Z" fill="#080609" opacity=".88"/>
+<g fill="#10090d" stroke="#4b111d" stroke-width="5">
+ <path d="M405 760V500q0-70 72-70h260q72 0 72 70v260z"/>
+ <path d="M485 500q-20-105 35-170l80-65 80 65q55 65 35 170l-28 155H513z"/>
+</g>
+<path d="M535 295l-22-85 70 43 35-93 35 93 70-43-22 85z" fill="#161014" stroke="url(#gold)" stroke-width="9" stroke-linejoin="round"/>
+<path d="M545 302h156" stroke="#c62b3f" stroke-width="8"/>
+<path d="M575 510l45-28 45 28-16 150h-58z" fill="#09070a" stroke="#551321" stroke-width="5"/>
+<path d="M600 480l20-18 20 18" fill="none" stroke="#d8b77d" stroke-width="4"/>
+<g fill="#ff6674" opacity=".75">
+ <circle class="ember" cx="90" cy="650" r="4"/><circle class="ember" cx="175" cy="570" r="3"/><circle class="ember" cx="355" cy="690" r="3"/><circle class="ember" cx="460" cy="420" r="3"/><circle class="ember" cx="710" cy="650" r="4"/><circle class="ember" cx="980" cy="560" r="3"/><circle class="ember" cx="1090" cy="680" r="4"/><circle class="ember" cx="1040" cy="390" r="3"/><circle class="ember" cx="760" cy="120" r="3"/><circle class="ember" cx="320" cy="300" r="3"/>
+</g>
+<rect width="1200" height="760" fill="url(#grain)" opacity=".8"/>
+<path d="M70 90H1130" stroke="#a82438" stroke-width="2" opacity=".7"/>
+<text x="78" y="70" fill="#f4e8e7" font-family="Arial,sans-serif" font-size="21" letter-spacing="7">RAVAN / INDEPENDENT CREATIVE DEVELOPMENT</text>
+<text x="1122" y="70" text-anchor="end" fill="#d88a91" font-family="monospace" font-size="14" letter-spacing="3">BUILD • CREATE • EXPLORE</text>
+<text x="600" y="680" text-anchor="middle" fill="#fff0ed" font-family="Georgia,serif" font-size="86" letter-spacing="18">RAVAN</text>
+<text x="600" y="720" text-anchor="middle" fill="#d4aeb1" font-family="monospace" font-size="15" letter-spacing="5">GAME DEVELOPMENT / 3D ART / CREATIVE TECHNOLOGY</text>
+<path d="M0 748H1200" stroke="#bd263d" stroke-width="5"/>
 </svg>
