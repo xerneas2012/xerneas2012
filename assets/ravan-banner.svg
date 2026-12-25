@@ -1,74 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
-<title id="title">RAVAN — The Crowned Creator</title>
-<desc id="desc">A crimson blood moon behind a crowned creator seated before a dark ruined castle, with red-black fantasy atmosphere and subtle creative-tool symbols.</desc>
+<title id="title">RAVAN — The Crowned Developer</title><desc id="desc">A hand-built heraldic scene: a crowned cloaked figure on a stone throne, a muted red moon, angular castle silhouettes and restrained steel-blue technical markings.</desc>
 <defs>
- <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030305"/><stop offset=".5" stop-color="#16080d"/><stop offset="1" stop-color="#050609"/></linearGradient>
- <radialGradient id="moon"><stop stop-color="#ff343c"/><stop offset=".68" stop-color="#a90d20"/><stop offset="1" stop-color="#430711"/></radialGradient>
- <linearGradient id="cloak" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#292329"/><stop offset=".45" stop-color="#08090d"/><stop offset="1" stop-color="#260910"/></linearGradient>
- <linearGradient id="metal"><stop stop-color="#f2e8e8"/><stop offset=".45" stop-color="#777078"/><stop offset="1" stop-color="#211e25"/></linearGradient>
- <filter id="redglow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="24"/></filter>
- <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
- <pattern id="grain" width="90" height="90" patternUnits="userSpaceOnUse"><circle cx="8" cy="17" r="1" fill="#fff" opacity=".2"/><circle cx="55" cy="48" r="1.2" fill="#f44" opacity=".25"/><circle cx="78" cy="8" r=".8" fill="#fff" opacity=".18"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset=".55" stop-color="#17131a"/><stop offset="1" stop-color="#080b11"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#9e3b47"/><stop offset="1" stop-color="#48202c"/></radialGradient>
+ <linearGradient id="cloak" x2="1" y2="1"><stop stop-color="#34323a"/><stop offset=".55" stop-color="#11131a"/><stop offset="1" stop-color="#090b10"/></linearGradient>
+ <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#d8d7d3"/><stop offset="1" stop-color="#737d88"/></linearGradient>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6f879d" stroke-opacity=".12" stroke-width="1"/></pattern>
 </defs>
-<rect width="1200" height="980" fill="url(#night)"/>
-<circle cx="600" cy="300" r="300" fill="#d10e29" opacity=".25" filter="url(#redglow)"/>
-<circle cx="600" cy="295" r="255" fill="url(#moon)" stroke="#fa3941" stroke-width="4"/>
-<circle cx="600" cy="295" r="238" fill="none" stroke="#ff9290" stroke-opacity=".28" stroke-width="3"/>
-<g fill="#4a0713" opacity=".42">
- <path d="M390 190q80-90 150-15t110-10q-15 85-105 85t-155-60z"/><path d="M510 360q70-90 140-20t80 85q-130 70-220-65z"/>
- <path d="M700 150q75-55 125 10l-55 80-90-25z"/><path d="M450 285q-65-60-115 5l60 95 80-30z"/>
-</g>
-<!-- ruined castle silhouette -->
-<g fill="#07070b" stroke="#351018" stroke-width="7">
- <path d="M810 490V260h65V210h42v60h55V170h40v-65h52v60h55v325z"/>
- <path d="M850 270h75v-75h32v75h90v-95h40v95h70v220H820z"/>
- <path d="M895 205v-55l35-35 35 35v55M1010 145V75l32-38 34 38v70"/>
- <path d="M805 490h385v35H805z"/>
-</g>
-<g fill="#f12c3b" opacity=".65"><rect x="895" y="300" width="20" height="45"/><rect x="1018" y="230" width="18" height="42"/><rect x="1092" y="190" width="16" height="40"/><rect x="965" y="370" width="22" height="46"/></g>
-<!-- distant dead branches -->
-<g fill="none" stroke="#8f2636" stroke-width="9" stroke-linecap="round" opacity=".6">
- <path d="M-20 530Q110 400 165 250M75 390 25 300M105 350 180 285M135 300 120 190M165 260 245 190M1180 600Q1100 430 1080 310M1120 430 1170 350M1100 390 1030 330"/>
-</g>
-<!-- throne -->
-<path d="M265 750V585q0-55 65-55h540q65 0 65 55v165z" fill="#08090d" stroke="#42111a" stroke-width="12"/>
-<path d="M310 590h580v180H310z" fill="#111116" stroke="#2e171d" stroke-width="8"/>
-<path d="M350 770 285 950h630l-65-180" fill="#090a0e" stroke="#3b1119" stroke-width="9"/>
-<!-- shoulders and back -->
-<path d="M360 810q-80-115-55-240 35-100 160-145l135-28 140 30q115 55 155 160l-28 230q-180 75-507-7z" fill="url(#cloak)" stroke="#40131c" stroke-width="10"/>
-<path d="M390 590q70-90 210-105l-30 230-150 145-70-145z" fill="#1b1218" stroke="#6d1a27" stroke-width="8"/>
-<path d="M810 590q-75-90-210-105l30 230 150 145 70-145z" fill="#090a0e" stroke="#55131f" stroke-width="8"/>
-<!-- hood -->
-<path d="M440 500q-20-125 160-165 185 35 160 165l-45 155H485z" fill="#09090e" stroke="#37121b" stroke-width="13"/>
-<!-- head/hair -->
-<path d="M480 395q-5-145 120-160 140 10 132 160l-32 100H505z" fill="#0b090e" stroke="#25131b" stroke-width="9"/>
-<g fill="#141017"><path d="M475 355q-45-85 5-115l-5-50 50 37 12-75 45 68 35-84 34 90 55-60-12 85 45 25-38 68-120 30z"/><path d="M500 380q-40-20-55 35l45 5-25 50 60-25zM690 360q50-45 75 5l-42 18 35 45-68-18z"/></g>
-<!-- crown -->
-<path d="M485 270 465 205l62 42 45-105 38 103 55-91 18 111 48-58-24 91H495z" fill="#08090d" stroke="url(#metal)" stroke-width="10" stroke-linejoin="miter"/>
-<path d="M492 282h224" stroke="#d92738" stroke-width="8"/>
-<path d="M596 205 610 225 596 244 582 225z" fill="#ed1e35" filter="url(#soft)"/>
-<!-- eye glow -->
-<path d="M680 420 702 430 682 448Z" fill="#ff1e36" filter="url(#redglow)"/>
-<path d="M681 420 701 430 683 440Z" fill="#ff263c"/>
-<!-- giant red R on cloak -->
-<path d="M520 575 670 530 740 585 650 640 740 720 675 715 590 645 560 730 535 710 585 620 530 620z" fill="none" stroke="#d61c31" stroke-width="23" stroke-linejoin="miter" opacity=".82"/>
-<path d="M525 610 675 570 620 630 730 710" fill="none" stroke="#fa273c" stroke-width="7" opacity=".8"/>
-<!-- side symbols -->
-<g fill="none" stroke="#c9bec5" stroke-width="6" opacity=".65">
- <path d="M70 345 125 315 180 345 125 375zM125 315v60M70 345l55 30 55-30"/>
- <path d="M1030 370q0-28 35-28h55q35 0 35 28v25h-125zM1050 370h18m-9-9v18M1105 370h18"/>
- <path d="M1040 460l45-25 45 25-45 26zM1085 486v55m-45-81v55l45 26 45-26v-55"/>
-</g>
-<g fill="#e3d8dd" opacity=".72" font-family="monospace" font-size="22" letter-spacing="5"><text x="65" y="420">3D</text><text x="1040" y="580">DEV</text></g>
-<!-- foreground rock and ember streaks -->
-<path d="M0 840 100 760l110 65 95 155H0zM1200 820l-115-95-100 90-95 165h310z" fill="#07080b" stroke="#291016" stroke-width="8"/>
-<g stroke="#f3263d" stroke-width="5" opacity=".75"><path d="M90 820l140-65M960 830l145-60M160 900l100-40M930 920l110-45"/></g>
-<rect width="1200" height="980" fill="url(#grain)"/>
-<!-- title plate -->
-<path d="M130 790 1070 790 1025 945H175z" fill="#050609" fill-opacity=".94" stroke="#5b1722" stroke-width="3"/>
-<path d="M150 802 1050 802" stroke="#e51f34" stroke-width="5"/>
-<text x="600" y="890" text-anchor="middle" fill="#f1e9e7" font-family="Georgia,serif" font-size="116" font-style="italic" font-weight="bold" letter-spacing="12">RAVAN</text>
-<path d="M190 908 410 908M790 908h220" stroke="#e52338" stroke-width="6"/>
-<text x="600" y="940" text-anchor="middle" fill="#d4c7c8" font-family="Arial,sans-serif" font-size="20" letter-spacing="10">GAME DEVELOPER  •  3D ARTIST</text>
-<path d="M0 0H1200" stroke="#ed283d" stroke-width="5"/>
+<rect width="1200" height="980" fill="url(#bg)"/><rect width="1200" height="980" fill="url(#grid)"/>
+<circle cx="590" cy="330" r="250" fill="url(#moon)" opacity=".85"/>
+<circle cx="590" cy="330" r="265" fill="none" stroke="#a52d3b" stroke-width="3"/>
+<path d="M0 575 100 470V300h90v90h70V245h90v330zm1200 0-100-105V300h-90v90h-70V245h-90v330z" fill="#090b10" stroke="#59616c" stroke-width="7"/>
+<path d="M80 575h1040M130 575V425h90v150m760 0V425h-90v150" fill="none" stroke="#6f879d" stroke-width="5" opacity=".55"/>
+<path d="M275 760V575q0-65 70-65h510q70 0 70 65v185l-70 180H345z" fill="#0a0c12" stroke="#59616c" stroke-width="10"/>
+<path d="M330 590h540v175H330z" fill="#171820" stroke="#a52d3b" stroke-width="5"/>
+<path d="M370 765 315 920h570l-55-155" fill="#101219" stroke="#59616c" stroke-width="8"/>
+<path d="M375 810q-55-120-10-245 45-100 235-130 190 30 235 130 45 125-10 245-200 90-450 0z" fill="url(#cloak)" stroke="#59616c" stroke-width="8"/>
+<path d="M460 520q-20-135 140-180 160 45 140 180l-35 140H495z" fill="#0a0b10" stroke="#6c2634" stroke-width="9"/>
+<path d="M475 355 458 285l66 42 36-91 42 91 54-76 20 83 54-40-22 80H485z" fill="#101219" stroke="url(#metal)" stroke-width="9"/>
+<path d="M490 370h220" stroke="#a52d3b" stroke-width="8"/>
+<path d="M535 435q65-30 130 0" fill="none" stroke="#6f879d" stroke-width="4" opacity=".7"/>
+<path d="M520 590 665 550l65 60-90 55 88 88-62-5-90-78-48 90-25-15 58-102-65-3z" fill="none" stroke="#a52d3b" stroke-width="19" stroke-linejoin="miter"/>
+<path d="M120 690h145m670 0h145M160 720h95m700 0h95" stroke="#6f879d" stroke-width="4" opacity=".65"/>
+<path d="M70 120h190M70 140h90M940 120h190M1040 140h90" stroke="#6f879d" stroke-width="3" opacity=".7"/>
+<text x="74" y="105" fill="#9aa7b4" font-family="monospace" font-size="20" letter-spacing="5">R / 001</text>
+<text x="1125" y="105" fill="#9aa7b4" text-anchor="end" font-family="monospace" font-size="20" letter-spacing="4">UNITY • 3D • BUILD</text>
+<path d="M0 940H1200" stroke="#a52d3b" stroke-width="5"/>
+<text x="600" y="890" text-anchor="middle" fill="#e0ded9" font-family="Georgia,serif" font-size="108" letter-spacing="13">RAVAN</text>
+<text x="600" y="930" text-anchor="middle" fill="#9aa7b4" font-family="monospace" font-size="20" letter-spacing="8">GAME DEVELOPER / 3D ARTIST</text>
 </svg>
