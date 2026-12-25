@@ -47,4 +47,23 @@
   });
 
   items.forEach((item) => observer.observe(item));
+
+  // Gentle 3D camera response on desktop; touch and reduced-motion users stay static.
+  const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  if (canHover && !reduceMotion) {
+    const heroVisual = document.querySelector(".hero-visual");
+    const heroFrame = heroVisual?.querySelector(".visual-frame");
+    if (heroVisual && heroFrame) {
+      heroVisual.addEventListener("pointermove", (event) => {
+        const bounds = heroVisual.getBoundingClientRect();
+        const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+        const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+        heroFrame.style.transform = `perspective(1000px) rotateX(${-y * 3}deg) rotateY(${x * 4}deg) rotate(1deg)`;
+      });
+      heroVisual.addEventListener("pointerleave", () => {
+        heroFrame.style.removeProperty("transform");
+      });
+    }
+  }
+
 })();
