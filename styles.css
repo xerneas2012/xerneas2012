@@ -241,3 +241,96 @@ h2 em { color: var(--ember); font-style: normal; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* GAME-DEV DETAIL LAYER — subtle HUD, scan pass, and interactive depth */
+.visual-frame { transform-style: preserve-3d; transition: transform .22s ease-out; }
+.visual-frame::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  left: 12px;
+  right: 12px;
+  top: 12px;
+  height: 2px;
+  pointer-events: none;
+  opacity: .72;
+  background: linear-gradient(90deg, transparent, rgba(255,95,92,.15), rgba(255,120,98,.85), rgba(255,95,92,.15), transparent);
+  box-shadow: 0 0 18px rgba(255,76,82,.55);
+  animation: hud-scan 6.8s ease-in-out infinite;
+}
+.game-hud {
+  position: absolute;
+  z-index: 5;
+  left: -25px;
+  bottom: 76px;
+  width: 205px;
+  padding: 12px 13px 11px;
+  border: 1px solid rgba(242,92,91,.42);
+  background: linear-gradient(135deg, rgba(10,11,15,.96), rgba(29,14,20,.92));
+  box-shadow: 0 12px 35px rgba(0,0,0,.42), inset 0 0 22px rgba(190,35,54,.08);
+  backdrop-filter: blur(12px);
+  animation: hud-float 5s ease-in-out infinite;
+}
+.game-hud::before, .game-hud::after {
+  content: "";
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  border-color: var(--ember);
+  border-style: solid;
+}
+.game-hud::before { top: -1px; left: -1px; border-width: 1px 0 0 1px; }
+.game-hud::after { right: -1px; bottom: -1px; border-width: 0 1px 1px 0; }
+.game-hud-top, .game-hud-main, .game-hud-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.game-hud-top { gap: 7px; color: #b8a7a4; font-size: 7px; font-weight: 700; letter-spacing: .16em; }
+.game-hud-top b { margin-left: auto; color: var(--ember); font-size: 7px; font-weight: 600; }
+.hud-live-dot { width: 5px; height: 5px; flex: 0 0 5px; border-radius: 50%; background: #ff655f; box-shadow: 0 0 0 0 rgba(255,101,95,.6); animation: hud-ping 2s ease-out infinite; }
+.game-hud-main { margin: 10px 0 8px; padding: 8px 0; border-block: 1px solid rgba(255,255,255,.09); }
+.game-hud-main > span { color: #827b80; font-size: 7px; letter-spacing: .16em; }
+.game-hud-main strong { color: #f0e9e4; font: 700 14px var(--body); letter-spacing: .05em; }
+.game-hud-main strong i { color: var(--ember); font-style: normal; }
+.game-hud-bottom { color: #9a8989; font-size: 6px; letter-spacing: .11em; }
+.game-hud-meter { display: flex; gap: 3px; height: 3px; margin-top: 10px; }
+.game-hud-meter i { flex: 1; background: rgba(236,75,79,.2); animation: hud-meter 2.4s ease-in-out infinite; }
+.game-hud-meter i:nth-child(2n) { animation-delay: .16s; }
+.game-hud-meter i:nth-child(3n) { animation-delay: .32s; }
+.game-hud-meter i:nth-child(4n) { animation-delay: .48s; }
+.project { transition: border-color .25s ease, box-shadow .25s ease; }
+.project-visual::before { animation: grid-drift 28s linear infinite; }
+.scan-ring { border-style: dashed; animation: ring-spin 32s linear infinite; }
+.creature-art img { animation: creature-float 5.5s ease-in-out infinite; }
+.truck-image img { will-change: transform; }
+@media (hover: hover) and (pointer: fine) {
+  .project:hover {
+    border-color: rgba(235,85,87,.42);
+    box-shadow: 0 16px 48px rgba(0,0,0,.28), 0 0 32px rgba(191,39,55,.08);
+  }
+  .project-card:hover .project-visual::after,
+  .project-feature:hover .project-visual::after { border-color: rgba(255,116,96,.36); }
+}
+@keyframes hud-scan {
+  0%, 8% { transform: translateY(0); opacity: 0; }
+  15% { opacity: .72; }
+  82% { opacity: .58; }
+  94%, 100% { transform: translateY(390px); opacity: 0; }
+}
+@keyframes hud-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -7px; } }
+@keyframes hud-ping { 0% { box-shadow: 0 0 0 0 rgba(255,101,95,.6); } 75%, 100% { box-shadow: 0 0 0 7px rgba(255,101,95,0); } }
+@keyframes hud-meter { 0%, 100% { opacity: .35; transform: scaleY(.6); } 50% { opacity: 1; transform: scaleY(1); background: rgba(255,104,91,.88); } }
+@keyframes grid-drift { to { background-position: 0 80px, 80px 0; } }
+@keyframes ring-spin { to { transform: rotate(360deg); } }
+@keyframes creature-float { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-7px) scale(1.025); } }
+@media (max-width: 620px) {
+  .game-hud { left: 7px; bottom: 62px; width: 184px; padding: 10px 11px 9px; }
+  .game-hud-main strong { font-size: 12px; }
+  .visual-frame::before { animation-duration: 8.5s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .visual-frame::before, .game-hud, .hud-live-dot, .game-hud-meter i,
+  .project-visual::before, .scan-ring, .creature-art img { animation: none !important; }
+  .visual-frame { transition: none; }
+}
