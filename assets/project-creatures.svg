@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="A technical creature concept silhouette and modelling guide">
+<rect width="900" height="560" fill="#10131a"/><g stroke="#6f879d" opacity=".35" stroke-width="2"><path d="M0 70H900M0 140H900M0 210H900M0 280H900M0 350H900M0 420H900M0 490H900M90 0V560M180 0V560M270 0V560M360 0V560M450 0V560M540 0V560M630 0V560M720 0V560M810 0V560"/></g>
+<path d="M450 95 520 160 565 245 530 360 450 425 370 360 335 245 380 160z" fill="#171b24" stroke="#a52d3b" stroke-width="7"/>
+<path d="M380 160 330 95 400 130 450 80 500 130 570 95 520 160" fill="none" stroke="#d7d8d6" stroke-width="8"/>
+<path d="M375 245 430 225 450 245 470 225 525 245M400 315l50 25 50-25" fill="none" stroke="#6f879d" stroke-width="8"/>
+<path d="M450 80V425M335 245H565" stroke="#6f879d" stroke-width="2" stroke-dasharray="8 10" opacity=".7"/>
+<circle cx="450" cy="260" r="155" fill="none" stroke="#59616c" stroke-width="2" stroke-dasharray="5 12"/>
+<text x="70" y="80" fill="#9aa7b4" font-family="monospace" font-size="18" letter-spacing="4">CREATURE STUDY / 02</text>
+<text x="70" y="510" fill="#e0ded9" font-family="Georgia,serif" font-size="42" letter-spacing="4">CONCEPT → MESH → REFINE</text>
+</svg>
