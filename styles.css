@@ -459,3 +459,11 @@ body::after { opacity: .018; }
 @media (hover: hover) and (pointer: fine) {
   .project:hover { border-color: rgba(115,196,122,.42); box-shadow: 0 14px 38px rgba(0,0,0,.3); }
 }
+
+
+/* Blood Moon banner: preserve the supplied 16:9 artwork proportions. */
+.hero-banner {
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  object-position: center;
+}
