@@ -467,3 +467,94 @@ body::after { opacity: .018; }
   object-fit: contain;
   object-position: center;
 }
+
+
+/* RAVAN MOTION SYSTEM — responsive, restrained and input-aware */
+:root {
+  --motion-fast: 180ms;
+  --motion-base: 420ms;
+  --motion-slow: 760ms;
+  --motion-ease: cubic-bezier(.2,.7,.2,1);
+}
+html { scroll-padding-top: 88px; }
+.site-header { -webkit-backdrop-filter: blur(18px); }
+.reveal {
+  transition:
+    opacity var(--motion-slow) var(--motion-ease),
+    transform var(--motion-slow) var(--motion-ease);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+.reveal.is-visible { will-change: auto; }
+.hero .reveal { transition-delay: 0ms; }
+.project, .process-step, .button, .site-nav a {
+  -webkit-tap-highlight-color: transparent;
+}
+.button, .project, .project-link, .text-link, .site-nav a {
+  transition-timing-function: var(--motion-ease);
+}
+.menu-toggle:focus-visible, a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--ember);
+  outline-offset: 4px;
+}
+.intro-band { overflow: hidden; }
+.intro-band-track { width: max-content; will-change: transform; }
+.visual-frame { backface-visibility: hidden; }
+.hero-banner, .shift-art img, .creature-art img, .truck-image img {
+  backface-visibility: hidden;
+}
+@media (hover: hover) and (pointer: fine) {
+  .project-card .truck-image img {
+    transition: transform 650ms var(--motion-ease), filter 650ms var(--motion-ease);
+  }
+  .project-card:hover .truck-image img {
+    transform: scale(1.035);
+    filter: saturate(1.08);
+  }
+  .button-primary:hover { transform: translateY(-2px); }
+}
+@media (max-width: 900px) {
+  .game-hud { left: 8px; }
+  .visual-frame { transform: none; }
+  .reveal { transition-duration: 620ms; }
+}
+@media (max-width: 620px) {
+  .reveal { transition-duration: 480ms; }
+  .game-hud { animation: none; }
+  .hud-live-dot, .game-hud-meter i { animation: none; }
+  .visual-frame::before { animation-duration: 14s; }
+  .project-visual::before { animation-duration: 40s; }
+  .intro-band-track { animation-duration: 34s; }
+  .hero-visual { overflow: visible; }
+  .site-nav { box-shadow: 0 18px 28px rgba(0,0,0,.24); }
+}
+@media (max-width: 380px) {
+  .hero-title { font-size: clamp(56px, 18vw, 68px); }
+  .game-hud { width: 168px; }
+  .frame-top, .frame-bottom { letter-spacing: .08em; }
+  .hero-actions { align-items: flex-start; flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  .reveal, .reveal.is-visible {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+  .intro-band-track, .hero-name span, .hero-name::after,
+  .game-hud, .hud-live-dot, .game-hud-meter i,
+  .visual-frame::before, .project-visual::before,
+  .scan-ring, .creature-art img {
+    animation: none !important;
+  }
+  .visual-frame, .truck-image img, .button, .project {
+    transform: none !important;
+    transition: none !important;
+  }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .hero { min-height: auto; padding-top: 42px; }
+  .hero-visual { max-width: 440px; }
+  .site-header { height: 64px; }
+}
