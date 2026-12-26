@@ -1,7 +1,7 @@
 <!-- RAVAN | Independent Creative Development -->
 <div align="center">
 
-<img src="assets/ravan-banner.svg" alt="RAVAN blood moon banner featuring a spectral stag above a winter city" width="100%" />
+<img src="assets/ravan-banner.webp" alt="RAVAN blood moon banner featuring a spectral stag above a winter city" width="100%" />
 
 ### GAME DEVELOPMENT · 3D ART · CREATIVE TECHNOLOGY
 
