@@ -1,31 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
-<title id="title">RAVAN — The Crowned Developer</title><desc id="desc">A hand-built heraldic scene: a crowned cloaked figure on a stone throne, a muted red moon, angular castle silhouettes and restrained steel-blue technical markings.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">RAVAN — Blood Moon Stag</title>
+<desc id="desc">The supplied panoramic artwork of a spectral stag beneath a crimson blood moon, overlooking a snowy city. The artwork itself is unchanged; gentle moonlight, a stag aura and drifting embers animate as separate overlays.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset=".55" stop-color="#17131a"/><stop offset="1" stop-color="#080b11"/></linearGradient>
- <radialGradient id="moon"><stop stop-color="#9e3b47"/><stop offset="1" stop-color="#48202c"/></radialGradient>
- <linearGradient id="cloak" x2="1" y2="1"><stop stop-color="#34323a"/><stop offset=".55" stop-color="#11131a"/><stop offset="1" stop-color="#090b10"/></linearGradient>
- <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#d8d7d3"/><stop offset="1" stop-color="#737d88"/></linearGradient>
- <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6f879d" stroke-opacity=".12" stroke-width="1"/></pattern>
+  <radialGradient id="moonGlow"><stop offset="0" stop-color="#ff2848" stop-opacity=".28"/><stop offset=".58" stop-color="#f31b3d" stop-opacity=".14"/><stop offset="1" stop-color="#f31b3d" stop-opacity="0"/></radialGradient>
+  <radialGradient id="stagGlow"><stop offset="0" stop-color="#ff6370" stop-opacity=".24"/><stop offset=".55" stop-color="#ff263f" stop-opacity=".12"/><stop offset="1" stop-color="#ff263f" stop-opacity="0"/></radialGradient>
+  <filter id="softEmber" x="-300%" y="-300%" width="700%" height="700%"><feGaussianBlur stdDeviation="2"/></filter>
 </defs>
-<rect width="1200" height="980" fill="url(#bg)"/><rect width="1200" height="980" fill="url(#grid)"/>
-<circle cx="590" cy="330" r="250" fill="url(#moon)" opacity=".85"/>
-<circle cx="590" cy="330" r="265" fill="none" stroke="#a52d3b" stroke-width="3"/>
-<path d="M0 575 100 470V300h90v90h70V245h90v330zm1200 0-100-105V300h-90v90h-70V245h-90v330z" fill="#090b10" stroke="#59616c" stroke-width="7"/>
-<path d="M80 575h1040M130 575V425h90v150m760 0V425h-90v150" fill="none" stroke="#6f879d" stroke-width="5" opacity=".55"/>
-<path d="M275 760V575q0-65 70-65h510q70 0 70 65v185l-70 180H345z" fill="#0a0c12" stroke="#59616c" stroke-width="10"/>
-<path d="M330 590h540v175H330z" fill="#171820" stroke="#a52d3b" stroke-width="5"/>
-<path d="M370 765 315 920h570l-55-155" fill="#101219" stroke="#59616c" stroke-width="8"/>
-<path d="M375 810q-55-120-10-245 45-100 235-130 190 30 235 130 45 125-10 245-200 90-450 0z" fill="url(#cloak)" stroke="#59616c" stroke-width="8"/>
-<path d="M460 520q-20-135 140-180 160 45 140 180l-35 140H495z" fill="#0a0b10" stroke="#6c2634" stroke-width="9"/>
-<path d="M475 355 458 285l66 42 36-91 42 91 54-76 20 83 54-40-22 80H485z" fill="#101219" stroke="url(#metal)" stroke-width="9"/>
-<path d="M490 370h220" stroke="#a52d3b" stroke-width="8"/>
-<path d="M535 435q65-30 130 0" fill="none" stroke="#6f879d" stroke-width="4" opacity=".7"/>
-<path d="M520 590 665 550l65 60-90 55 88 88-62-5-90-78-48 90-25-15 58-102-65-3z" fill="none" stroke="#a52d3b" stroke-width="19" stroke-linejoin="miter"/>
-<path d="M120 690h145m670 0h145M160 720h95m700 0h95" stroke="#6f879d" stroke-width="4" opacity=".65"/>
-<path d="M70 120h190M70 140h90M940 120h190M1040 140h90" stroke="#6f879d" stroke-width="3" opacity=".7"/>
-<text x="74" y="105" fill="#9aa7b4" font-family="monospace" font-size="20" letter-spacing="5">R / 001</text>
-<text x="1125" y="105" fill="#9aa7b4" text-anchor="end" font-family="monospace" font-size="20" letter-spacing="4">UNITY • 3D • BUILD</text>
-<path d="M0 940H1200" stroke="#a52d3b" stroke-width="5"/>
-<text x="600" y="890" text-anchor="middle" fill="#e0ded9" font-family="Georgia,serif" font-size="108" letter-spacing="13">RAVAN</text>
-<text x="600" y="930" text-anchor="middle" fill="#9aa7b4" font-family="monospace" font-size="20" letter-spacing="8">GAME DEVELOPER / 3D ARTIST</text>
+<style>
+.moon-glow{transform-box:fill-box;transform-origin:center;animation:moonPulse 9s ease-in-out infinite}
+.stag-glow{animation:stagPulse 7s ease-in-out infinite}
+.ember{fill:#ff6472;opacity:0;filter:url(#softEmber);animation:emberRise 12s ease-in-out infinite}
+.e2{animation-duration:14s;animation-delay:-4s}.e3{animation-duration:13s;animation-delay:-8s}
+.e4{animation-duration:15s;animation-delay:-6s}.e5{animation-duration:12.5s;animation-delay:-9s}
+.e6{animation-duration:16s;animation-delay:-11s}.e7{animation-duration:13.5s;animation-delay:-3s}
+.e8{animation-duration:15.5s;animation-delay:-7s}.e9{animation-duration:14.5s;animation-delay:-10s}
+.e10{animation-duration:17s;animation-delay:-12s}
+@keyframes moonPulse{0%,100%{opacity:.48;transform:scale(.97)}50%{opacity:.82;transform:scale(1.04)}}
+@keyframes stagPulse{0%,100%{opacity:.42}50%{opacity:.82}}
+@keyframes emberRise{0%{opacity:0;transform:translate(0,28px) scale(.65)}18%{opacity:.66}78%{opacity:.42}100%{opacity:0;transform:translate(14px,-92px) scale(1.05)}}
+@media(prefers-reduced-motion:reduce){.moon-glow,.stag-glow,.ember{animation:none!important}.moon-glow{opacity:.62}.stag-glow{opacity:.58}.ember{opacity:.28}}
+</style>
+<g id="artwork">
+<image href="banner-tiles/tile-01.webp" x="0" y="0" width="300" height="225"/>
+<image href="banner-tiles/tile-02.webp" x="300" y="0" width="300" height="225"/>
+<image href="banner-tiles/tile-03.webp" x="600" y="0" width="300" height="225"/>
+<image href="banner-tiles/tile-04.webp" x="900" y="0" width="300" height="225"/>
+<image href="banner-tiles/tile-05.webp" x="0" y="225" width="300" height="225"/>
+<image href="banner-tiles/tile-06.webp" x="300" y="225" width="300" height="225"/>
+<image href="banner-tiles/tile-07.webp" x="600" y="225" width="300" height="225"/>
+<image href="banner-tiles/tile-08.webp" x="900" y="225" width="300" height="225"/>
+<image href="banner-tiles/tile-09.webp" x="0" y="450" width="300" height="225"/>
+<image href="banner-tiles/tile-10.webp" x="300" y="450" width="300" height="225"/>
+<image href="banner-tiles/tile-11.webp" x="600" y="450" width="300" height="225"/>
+<image href="banner-tiles/tile-12.webp" x="900" y="450" width="300" height="225"/>
+</g>
+<circle class="moon-glow" cx="600" cy="142" r="278" fill="url(#moonGlow)"/>
+<ellipse class="stag-glow" cx="600" cy="360" rx="170" ry="240" fill="url(#stagGlow)"/>
+<g aria-hidden="true">
+<circle class="ember e1" cx="82" cy="520" r="3"/>
+<circle class="ember e2" cx="208" cy="410" r="2.7"/>
+<circle class="ember e3" cx="334" cy="548" r="2.5"/>
+<circle class="ember e4" cx="465" cy="330" r="2.6"/>
+<circle class="ember e5" cx="706" cy="520" r="3"/>
+<circle class="ember e6" cx="825" cy="385" r="2.4"/>
+<circle class="ember e7" cx="964" cy="520" r="3.1"/>
+<circle class="ember e8" cx="1090" cy="435" r="2.5"/>
+<circle class="ember e9" cx="760" cy="92" r="2.2"/>
+<circle class="ember e10" cx="420" cy="148" r="2.5"/>
+</g>
 </svg>
