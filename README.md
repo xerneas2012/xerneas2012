@@ -1,78 +1,122 @@
-<!-- RAVAN | Independent Creative Development -->
+ <!-- RAVAN | Independent Creative Development -->
+
 <div align="center">
 
-<img src="assets/ravan-banner.svg" alt="RAVAN blood moon banner featuring a spectral stag above a winter city" width="100%" />
+# R A V A N
 
-### GAME DEVELOPMENT · 3D ART · CREATIVE TECHNOLOGY
+**GAME DEVELOPMENT · 3D ART · CREATIVE TECHNOLOGY**
 
-**Building playable worlds, original characters, and useful creative tools.**
+Building playable worlds, original characters, and useful creative tools.
 
-[Portfolio](https://xerneas2012.github.io/xerneas2012/) · [Selected work](#selected-work) · [Current focus](#current-focus)
+[PORTFOLIO](https://xerneas2012.github.io/xerneas2012/) · [SELECTED WORK](#selected-work) · [CURRENT FOCUS](#current-focus)
+
+`INDEPENDENT CREATIVE DEVELOPMENT`
 
 </div>
 
 ---
 
-## The creator
+## 01 / The Creator
 
 I'm **RAVAN**, an independent creator working across game development, 3D creation, and practical creative technology.
 
-I learn by building: prototyping systems, modelling assets, testing workflows, and documenting what works. This profile is a curated record of real projects and experiments, not a wall of decorative badges.
+I learn by building: prototyping gameplay, modelling assets, experimenting with tools, and documenting the process.
 
-## Selected work
+This profile is a curated collection of real projects, experiments, and creative work.
 
-| Project | Focus | Status |
-| --- | --- | --- |
-| **The Last Shift** | A hospital-themed horror game built in Unity, focused on atmosphere, environments, and gameplay systems. | In development |
-| **Characters & Creatures** | Original 3D character and creature experiments, including concept-to-mesh workflows and Blender refinement. | Ongoing |
-| **Hoglin Truck** | A Minecraft-inspired low-poly vehicle concept created in Blender, with source files and presentation renders. | Published |
+## 02 / Selected Work
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/xerneas2012/Hoglin_Truck">
-  <img src="https://raw.githubusercontent.com/xerneas2012/Hoglin_Truck/main/renders/front_view.png" alt="Hoglin Truck — front render" width="76%" />
+<a href="https://xerneas2012.github.io/xerneas2012/">
+<img src="assets/project-last-shift.svg" width="100%" alt="The Last Shift"/>
 </a>
 
-**[Explore Hoglin Truck →](https://github.com/xerneas2012/Hoglin_Truck)**
+### The Last Shift
 
-</div>
+A hospital-themed horror game developed in Unity, focused on atmosphere, environments, and gameplay systems.
 
-## Toolkit
+`UNITY` `C#` `GAME DEVELOPMENT`
 
-| Area | Tools |
-| --- | --- |
-| Game development | Unity · C# |
-| 3D creation | Blender · TripoSR · FBX / GLB workflows |
-| Programming | Python · scripting |
-| Workflow | Git · GitHub |
+**Status:** In development
 
-*Tools listed reflect hands-on project work and experimentation.*
+[Explore portfolio ↗](https://xerneas2012.github.io/xerneas2012/)
 
-## Current focus
+</td>
+<td width="50%" valign="top">
 
-- Building and improving **The Last Shift** in Unity.
-- Creating original characters, creatures, props, and usable 3D assets.
-- Improving concept-to-mesh workflows and asset presentation.
-- Exploring practical AI-assisted creative tools within real hardware limits.
-- Publishing work with clear documentation and honest progress notes.
+<a href="https://github.com/xerneas2012/Hoglin_Truck">
+<img src="https://raw.githubusercontent.com/xerneas2012/Hoglin_Truck/main/renders/front_view.png" width="100%" alt="Hoglin Truck"/>
+</a>
 
-## Working principles
+### Hoglin Truck
 
-**Build first. Test honestly. Improve deliberately.**
+A Minecraft-inspired, Hoglin-themed low-poly vehicle concept created in Blender.
 
-- Original work over inflated claims.
-- Clear documentation over visual noise.
-- Useful results over decorative metrics.
-- Consistent design over unrelated visual elements.
+`BLENDER` `3D MODELLING` `LOW-POLY`
 
----
+**Status:** Published
+
+[Explore repository ↗](https://github.com/xerneas2012/Hoglin_Truck)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/project-creatures.svg" width="100%" alt="Character and creature studies"/>
+
+### Characters & Creatures
+
+Original character and creature experiments, from concept references to mesh generation and real-time asset preparation.
+
+`BLENDER` `3D ASSETS` `CHARACTER DESIGN`
+
+**Status:** Ongoing
+
+[Explore portfolio ↗](https://xerneas2012.github.io/xerneas2012/)
+
+</td>
+<td width="50%" valign="top">
+
+### Kilkari Attendance System
+
+A Windows desktop attendance-management package with an SQLite data layer and project documentation.
+
+`WINDOWS` `PYTHON` `SQLITE`
+
+**Status:** Initial package prepared. Runtime verification and source-code publication pending.
+
+[Explore repository ↗](https://github.com/xerneas2012/Kilkari-Attendance-System)
+
+</td>
+</tr>
+</table>
+
+## 03 / Toolkit
 
 <div align="center">
 
-<img src="assets/ravan-mark.svg" alt="RAVAN monogram" width="68" />
-
-**RAVAN**
-
-<sub>INDEPENDENT CREATIVE DEVELOPMENT · GAME WORLDS · 3D ASSETS · TOOLS</sub>
+<img src="https://img.shields.io/badge/Unity-111111?style=for-the-badge&logo=unity&logoColor=white" alt="Unity"/>
+<img src="https://img.shields.io/badge/Blender-111111?style=for-the-badge&logo=blender&logoColor=F5792A" alt="Blender"/>
+<img src="https://img.shields.io/badge/C%23-111111?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp"/>
+<img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
+<img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
 
 </div>
+
+| Area | Tools and workflows |
+|:--|:--|
+| Game Development | Unity · C# |
+| 3D Creation | Blender · TripoSR · FBX / GLB |
+| Programming | Python · Scripting |
+| Project Workflow | Git · GitHub · Documentation |
+
+*Reflects hands-on project work and experimentation.*
+
+## 04 / Current Focus
+
+- Developing
