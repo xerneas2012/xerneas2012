@@ -8,7 +8,7 @@
 
 Building playable worlds, original characters, and useful creative tools.
 
-[PORTFOLIO](https://xerneas2012.github.io/xerneas2012/) · [SELECTED WORK](#selected-work) · [CURRENT FOCUS](#current-focus)
+[PORTFOLIO](https://xerneas2012.github.io/xerneas2012/) · [SELECTED WORK](#02--selected-work) · [CURRENT FOCUS](#04--current-focus)
 
 `INDEPENDENT CREATIVE DEVELOPMENT`
 
@@ -119,4 +119,31 @@ A Windows desktop attendance-management package with an SQLite data layer and pr
 
 ## 04 / Current Focus
 
-- Developing
+- Developing **The Last Shift** in Unity, with attention to atmosphere, environments, and gameplay systems.
+- Creating and refining original characters, creatures, props, and reusable 3D assets.
+- Improving concept-to-mesh workflows and preparing models for real-time use.
+- Testing practical AI-assisted creative tools within real hardware limits.
+- Documenting the process and publishing work with clear, verified project information.
+
+## 05 / Working Principles
+
+**Build first. Test honestly. Improve deliberately.**
+
+- Original work over inflated claims.
+- Clear documentation over decorative noise.
+- Useful results over vanity metrics.
+- Consistent RAVAN identity across projects.
+
+---
+
+<div align="center">
+
+<img src="assets/ravan-mark.svg" alt="RAVAN monogram" width="60" />
+
+**RAVAN**
+
+<sub>INDEPENDENT CREATIVE DEVELOPMENT · GAME WORLDS · 3D ASSETS · TOOLS</sub>
+
+<p><a href="https://xerneas2012.github.io/xerneas2012/">Visit the portfolio ↗</a></p>
+
+</div>
