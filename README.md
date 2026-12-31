@@ -2,11 +2,7 @@
 
 <div align="center">
 
-# R A V A N
-
-**GAME DEVELOPMENT · 3D ART · CREATIVE TECHNOLOGY**
-
-Building playable worlds, original characters, and useful creative tools.
+<img src="assets/ravan-banner-minimal.svg" width="100%" alt="RAVAN blood moon banner — independent creative development"/>
 
 [PORTFOLIO](https://xerneas2012.github.io/xerneas2012/) · [SELECTED WORK](#02--selected-work) · [CURRENT FOCUS](#04--current-focus)
 
