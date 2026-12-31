@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
-<title id="title">RAVAN — Independent Creative Development</title>
-<desc id="desc">A black and crimson blood moon banner with RAVAN typography, distant city silhouettes, drifting embers and subtle green accents.</desc>
+<title id="title">RAVAN — Spectral Stag / Independent Creative Development</title>
+<desc id="desc">A black and crimson RAVAN banner featuring the approved spectral stag emblem against a blood moon, with distant city silhouettes, drifting embers and restrained green accents.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#030303"/><stop offset="55%" stop-color="#100707"/><stop offset="100%" stop-color="#020503"/></linearGradient>
   <radialGradient id="moon"><stop offset="0%" stop-color="#ff5548"/><stop offset="65%" stop-color="#a20e17"/><stop offset="100%" stop-color="#410006"/></radialGradient>
@@ -32,6 +32,8 @@
 <text x="100" y="255" font-family="Georgia,serif" font-size="150" font-weight="bold" letter-spacing="14" fill="url(#redText)" stroke="#280005" stroke-width="2">RAVAN</text>
 <text x="110" y="305" font-family="Arial,sans-serif" font-size="20" letter-spacing="7" fill="#c6c6c6">GAME DEVELOPMENT · 3D ART · CREATIVE TECHNOLOGY</text>
 <text x="110" y="355" font-family="Arial,sans-serif" font-size="15" letter-spacing="3" fill="#858585">BUILDING WORLDS BEYOND IMAGINATION</text>
+<!-- Approved spectral stag mark, layered over the blood moon. -->
+<image href="branding/ravan-mark.png" x="1005" y="90" width="230" height="230" preserveAspectRatio="xMidYMid meet"/>
 <g fill="#ed3030"><circle class="ember" cx="80" cy="100" r="2"/><circle class="ember e2" cx="300" cy="60" r="3"/><circle class="ember e3" cx="500" cy="400" r="2"/><circle class="ember e4" cx="720" cy="90" r="2"/><circle class="ember e5" cx="900" cy="350" r="3"/><circle class="ember e6" cx="1300" cy="80" r="2"/><circle class="ember e7" cx="1400" cy="300" r="3"/><circle class="ember e8" cx="650" cy="180" r="2"/></g>
 <path d="M100 450H1400" stroke="#245c32" stroke-width="2" opacity=".8"/>
 <g fill="none" stroke="#a20e17" stroke-width="2"><path d="M40 40H100M40 40V100M1460 40H1400M1460 40V100M40 460H100M40 460V400M1460 460H1400M1460 460V400"/></g>
