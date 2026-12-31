@@ -134,7 +134,7 @@ A Windows desktop attendance-management package with an SQLite data layer and pr
 
 <div align="center">
 
-<img src="assets/ravan-mark.svg" alt="RAVAN monogram" width="60" />
+<img src="assets/branding/ravan-mark.png" alt="RAVAN spectral stag emblem" width="60" />
 
 **RAVAN**
 
