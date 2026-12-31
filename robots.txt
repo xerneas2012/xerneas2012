@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xerneas2012.github.io/xerneas2012/sitemap.xml
