@@ -558,3 +558,196 @@ html { scroll-padding-top: 88px; }
   .hero-visual { max-width: 440px; }
   .site-header { height: 64px; }
 }
+
+
+/* RAVAN MOTION SYSTEM v2 — smooth, responsive and performance-aware */
+:root {
+  --motion-ease: cubic-bezier(.22, .68, .24, 1);
+  --motion-reveal-duration: 560ms;
+  --motion-reveal-distance: 22px;
+}
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, var(--motion-reveal-distance), 0);
+  transition:
+    opacity var(--motion-reveal-duration) var(--motion-ease),
+    transform var(--motion-reveal-duration) var(--motion-ease);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: auto;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+.visual-frame {
+  transition: transform 360ms var(--motion-ease);
+  backface-visibility: hidden;
+}
+.visual-frame.is-pointer-active { transition: none; }
+.truck-image img { will-change: auto; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-name span {
+    animation-name: ravan-name-rise;
+    animation-duration: 780ms;
+    animation-timing-function: var(--motion-ease);
+  }
+  .hero-name::after {
+    animation-name: ravan-name-line;
+    filter: none;
+  }
+  .orbit-one { animation-duration: 28s; }
+  .intro-band-track {
+    animation: ravan-ticker 44s linear infinite;
+    transform: translate3d(0, 0, 0);
+    will-change: auto;
+  }
+  .visual-frame::before {
+    animation: ravan-scan 10s ease-in-out infinite;
+  }
+  .game-hud {
+    animation: ravan-hud-float 7s ease-in-out infinite;
+  }
+  .hud-live-dot {
+    animation: ravan-status-pulse 2.8s ease-in-out infinite;
+  }
+  .game-hud-meter i {
+    animation: ravan-meter-pulse 3s ease-in-out infinite;
+    transform-origin: bottom;
+  }
+  .project-visual::before {
+    animation: ravan-grid-drift 42s ease-in-out infinite alternate;
+  }
+  .creature-art img {
+    animation: ravan-creature-float 7s ease-in-out infinite;
+  }
+}
+
+@keyframes ravan-name-rise {
+  from { opacity: 0; transform: translate3d(0, 22px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes ravan-name-line {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes ravan-ticker {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+@keyframes ravan-scan {
+  0%, 8% { opacity: 0; transform: translate3d(0, 0, 0); }
+  16% { opacity: .62; }
+  82% { opacity: .48; }
+  94%, 100% { opacity: 0; transform: translate3d(0, 390px, 0); }
+}
+@keyframes ravan-hud-float {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -6px, 0); }
+}
+@keyframes ravan-hud-float-lite {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -2px, 0); }
+}
+@keyframes ravan-status-pulse {
+  0%, 100% { opacity: .72; transform: scale(.88); }
+  50% { opacity: 1; transform: scale(1); }
+}
+@keyframes ravan-meter-pulse {
+  0%, 100% { opacity: .42; transform: scaleY(.58); }
+  50% { opacity: .92; transform: scaleY(1); }
+}
+@keyframes ravan-grid-drift {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(0, 10px, 0); }
+}
+@keyframes ravan-creature-float {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(0, -5px, 0) scale(1.012); }
+}
+@keyframes ravan-creature-float-lite {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -2px, 0); }
+}
+
+/* Touch, data-saving and lower-powered devices keep motion, but at a gentler pace. */
+.motion-lite {
+  --motion-reveal-duration: 480ms;
+  --motion-reveal-distance: 14px;
+}
+.motion-lite .hero-name span { animation-duration: 680ms; }
+.motion-lite .hero-name::after { animation-duration: 540ms; }
+.motion-lite .orbit-one { animation-duration: 36s; }
+.motion-lite .intro-band-track { animation-duration: 58s; }
+.motion-lite .visual-frame::before {
+  animation-duration: 16s;
+  box-shadow: 0 0 8px rgba(255, 76, 82, .35);
+}
+.motion-lite .game-hud {
+  animation-name: ravan-hud-float-lite;
+  animation-duration: 9s;
+}
+.motion-lite .hud-live-dot { animation-duration: 3.6s; }
+.motion-lite .game-hud-meter i { animation-duration: 4s; }
+.motion-lite .project-visual::before { animation-duration: 58s; }
+.motion-lite .creature-art img {
+  animation-name: ravan-creature-float-lite;
+  animation-duration: 9s;
+}
+
+/* Decorative loops pause when they are out of view or the tab is hidden. */
+.hero-visual.motion-offscreen .visual-frame::before,
+.hero-visual.motion-offscreen .game-hud,
+.intro-band.motion-offscreen .intro-band-track,
+.project-visual.motion-offscreen::before,
+.project-visual.motion-offscreen .creature-art img,
+.page-hidden .hero-visual .visual-frame::before,
+.page-hidden .hero-visual .game-hud,
+.page-hidden .intro-band-track,
+.page-hidden .project-visual::before,
+.page-hidden .creature-art img {
+  animation-play-state: paused !important;
+}
+
+/* Hover lifts are reserved for devices that actually have hover input. */
+@media (hover: none), (pointer: coarse) {
+  .button:hover,
+  .button-primary:hover {
+    transform: none;
+    box-shadow: 0 9px 30px rgba(163, 29, 44, .18);
+  }
+  .project-card:hover .truck-image img {
+    transform: none;
+    filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  .reveal, .reveal.is-visible {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+  .hero-name span,
+  .hero-name::after,
+  .orbit-one,
+  .intro-band-track,
+  .visual-frame::before,
+  .game-hud,
+  .hud-live-dot,
+  .game-hud-meter i,
+  .project-visual::before,
+  .scan-ring,
+  .creature-art img {
+    animation: none !important;
+  }
+  .visual-frame,
+  .truck-image img,
+  .button,
+  .project {
+    transform: none !important;
+    transition: none !important;
+  }
+}
