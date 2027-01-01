@@ -83,8 +83,8 @@
     let height = 0;
     let dpr = 1;
     let raf = 0;
-    let startedAt = 0;
     let lastFrame = 0;
+    let elapsed = 0;
     let settled = false;
 
     const resize = () => {
@@ -142,17 +142,15 @@
     };
 
     const frame = (now) => {
-      if (!startedAt) startedAt = now;
-      if (document.hidden) {
-        raf = requestAnimationFrame(frame);
-        return;
-      }
+      raf = 0;
+      if (document.hidden) return;
       if (now - lastFrame < 1000 / 60) {
         raf = requestAnimationFrame(frame);
         return;
       }
       const delta = lastFrame ? Math.min((now - lastFrame) / 1000, 0.04) : 0.016;
       lastFrame = now;
+      elapsed += delta * 1000;
 
       ctx.fillStyle = "rgba(4, 10, 7, 0.20)";
       ctx.fillRect(0, 0, width, height);
@@ -180,14 +178,24 @@
 
       drawLetterMask();
 
-      if (now - startedAt >= 2250) {
+      if (elapsed >= 2250) {
         finish();
-        cancelAnimationFrame(raf);
         return;
       }
       raf = requestAnimationFrame(frame);
     };
 
+    const syncAnimationVisibility = () => {
+      if (document.hidden) {
+        if (raf) cancelAnimationFrame(raf);
+        raf = 0;
+        lastFrame = 0;
+        return;
+      }
+      if (!settled && !raf) raf = requestAnimationFrame(frame);
+    };
+
+    document.addEventListener("visibilitychange", syncAnimationVisibility);
     resize();
     if ("ResizeObserver" in window) {
       const observer = new ResizeObserver(resize);
