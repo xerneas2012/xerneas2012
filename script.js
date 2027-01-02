@@ -53,6 +53,12 @@
     });
   }
 
+  // Keep the mobile menu state in sync when the viewport crosses the CSS breakpoint.
+  const mobileNavQuery = window.matchMedia("(max-width: 620px)");
+  subscribeToMedia(mobileNavQuery, () => {
+    if (!mobileNavQuery.matches) closeMenu();
+  });
+
   const year = document.querySelector("#year");
   if (year) year.textContent = String(new Date().getFullYear());
 
